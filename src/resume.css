@@ -22,9 +22,9 @@
 .profile-details{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(250px,.7fr);gap:6%;padding:78px 0;border-bottom:1px solid var(--line)}
 .skills-panel>h2{margin:0 0 30px}
 .skill-groups{display:grid;grid-template-columns:1fr 1fr;gap:22px 25px}
-.skill-group h3{font:9px var(--mono);letter-spacing:.075em;text-transform:uppercase;color:#73776d;margin:0 0 10px}
+.skill-group h3{font:10px var(--mono);letter-spacing:.075em;text-transform:uppercase;color:#73776d;margin:0 0 10px}
 .skill-group .tags{gap:6px}
-.skill-group .tags span{font-size:8px;padding:6px 7px}
+.skill-group .tags span{font-size:11px;padding:7px 9px}
 .credentials-panel{border-left:1px solid var(--line);padding-left:27px;display:flex;flex-direction:column;gap:26px}
 .credential-block .eyebrow{margin-bottom:12px}
 .credential-block h3{font:500 17px/1.45 var(--display);letter-spacing:-.02em;margin:0 0 7px}
